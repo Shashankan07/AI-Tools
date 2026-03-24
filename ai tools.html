@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Best AI Tools</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #010000;
+      color: #333;
+      padding: 0;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: 50px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: bold;
+      animation: titleGlow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes titleGlow {
+      0% {
+        text-shadow: 0 0 10px rgba(255, 215, 0, 1), 0 0 20px rgba(255, 215, 0, 1), 0 0 30px rgba(255, 215, 0, 1);
+      }
+      100% {
+        text-shadow: 0 0 20px rgba(255, 215, 0, 1), 0 0 40px rgba(255, 215, 0, 1), 0 0 60px rgba(255, 215, 0, 1);
+      }
+    }
+
+    /* Parallax scrolling effect */
+    .parallax {
+      background-image: url('parallax-image.jpg');
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      height: 50vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 50px;
+      font-weight: bold;
+      text-align: center;
+      text-shadow: 0 0 20px rgba(255, 215, 0, 1), 0 0 40px rgba(255, 215, 0, 1), 0 0 60px rgba(255, 215, 0, 1);
+    }
+
+    /* AI Tools Section */
+    .ai-tools-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 20px;
+      justify-items: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .ai-tool-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 300px;
+      cursor: pointer;
+    }
+
+    .ai-tool-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .ai-tool-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .ai-tool-card:hover img {
+      transform: scale(1.1);
+      filter: brightness(0.8);
+    }
+
+    .ai-tool-card h2 {
+      padding: 15px 0;
+      font-size: 22px;
+      color: #222;
+      font-weight: bold;
+    }
+
+    .ai-tool-card p {
+      padding: 0 20px 20px;
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 14px;
+    }
+
+    /* Animation for fadeIn effect */
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .ai-tools-section {
+        padding: 40px 10px;
+      }
+
+      .ai-tool-card {
+        width: 90%;
+      }
+
+      header h1 {
+        font-size: 32px;
+      }
+
+      .parallax {
+        font-size: 35px;
+      }
+    }
+
+    /* About and Contact Us Section */
+    .about, .contact {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #222;
+      color: white;
+    }
+
+    .about h2, .contact h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .about p, .contact p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      margin: 10px 0;
+      width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      background-color: #ff9900;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .contact button:hover {
+      background-color: #ff6600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>The Best AI Tools</h1>
+  </header>
+
+  <section class="parallax">
+    <h2>Unlock the Power of AI</h2>
+  </section>
+
+  <section class="ai-tools-section">
+    <!-- AI Tool 1: Midjourney -->
+    <div class="ai-tool-card">
+      <img src="Midjourney.png" alt="Midjourney" />
+      <h2>Midjourney</h2>
+      <p>Midjourney is a creative AI tool for generating art and visuals based on text prompts.</p>
+    </div>
+
+    <!-- AI Tool 2: RunwayML -->
+    <div class="ai-tool-card">
+      <img src="RunwayML.png" alt="RunwayML" />
+      <h2>RunwayML</h2>
+      <p>RunwayML provides AI-powered creative tools for artists and designers to create amazing visuals.</p>
+    </div>
+
+    <!-- AI Tool 3: GitHub Copilot -->
+    <div class="ai-tool-card">
+      <img src="GitHub Copilot.png" alt="GitHub Copilot" />
+      <h2>GitHub Copilot</h2>
+      <p>GitHub Copilot is an AI-powered coding assistant for developers to enhance productivity.</p>
+    </div>
+
+    <!-- AI Tool 4: Jasper AI -->
+    <div class="ai-tool-card">
+      <img src="Jasper AI.png" alt="Jasper AI" />
+      <h2>Jasper AI</h2>
+      <p>Jasper AI helps marketers and content creators generate high-quality written content quickly.</p>
+    </div>
+
+    <!-- AI Tool 5: Leonardo AI -->
+    <div class="ai-tool-card">
+      <img src="Leonardo AI.jpeg" alt="Leonardo AI" />
+      <h2>Leonardo AI</h2>
+      <p>Leonardo AI is an advanced creative tool for generating and editing digital content.</p>
+    </div>
+
+    <!-- AI Tool 6: Notion AI -->
+    <div class="ai-tool-card">
+      <img src="Notion AI.png" alt="Notion AI" />
+      <h2>Notion AI</h2>
+      <p>Notion AI is a productivity assistant that helps you organize tasks and generate content effortlessly.</p>
+    </div>
+
+    <!-- AI Tool 7: Copy.ai -->
+    <div class="ai-tool-card">
+      <img src="Copy.ai" alt="Copy.ai" />
+      <h2>Copy.ai</h2>
+      <p>Copy.ai is a tool that uses AI to assist with writing, making content generation faster and easier.</p>
+    </div>
+
+    <!-- AI Tool 8: Descript -->
+    <div class="ai-tool-card">
+      <img src="Descript.png" alt="Descript" />
+      <h2>Descript</h2>
+      <p>Descript is an all-in-one audio and video editing tool powered by AI to simplify editing tasks.</p>
+    </div>
+
+    <!-- AI Tool 9: Writesonic -->
+    <div class="ai-tool-card">
+      <img src="writesonic.jpeg" alt="Writesonic" />
+      <h2>Writesonic</h2>
+      <p>Writesonic is a powerful AI tool for generating high-quality marketing content and blogs.</p>
+    </div>
+
+    <!-- AI Tool 10: Grammarly -->
+    <div class="ai-tool-card">
+      <img src="Grammarly.png" alt="Grammarly" />
+      <h2>Grammarly</h2>
+      <p>Grammarly is a writing assistant that uses AI to help you improve your writing by checking grammar and style.</p>
+    </div>
+
+    <!-- AI Tool 11: DeepL -->
+    <div class="ai-tool-card">
+      <img src="DeepL.png" alt="DeepL" />
+      <h2>DeepL</h2>
+      <p>DeepL is an AI-powered translation tool known for its high accuracy and fluency in multiple languages.</p>
+    </div>
+
+    <!-- AI Tool 12: ChatGPT -->
+    <div class="ai-tool-card">
+      <img src="ChatGPT.png" alt="ChatGPT" />
+      <h2>ChatGPT</h2>
+      <p>ChatGPT is an advanced AI chatbot that can help answer questions, generate text, and assist with various tasks.</p>
+    </div>
+
+    <!-- AI Tool 13: AI Dungeon -->
+    <div class="ai-tool-card">
+      <img src="AI Dungeon.jpeg" alt="AI Dungeon" />
+      <h2>AI Dungeon</h2>
+      <p>AI Dungeon is an interactive storytelling platform powered by AI that allows users to create their own adventures.</p>
+    </div>
+
+    <!-- AI Tool 14: Synthesia -->
+    <div class="ai-tool-card">
+      <img src="Synthesia.jpeg" alt="Synthesia" />
+      <h2>Synthesia</h2>
+      <p>Synthesia is an AI-based video generation platform that allows users to create realistic videos with virtual avatars.</p>
+    </div>
+
+    <!-- AI Tool 15: Lumen5 -->
+    <div class="ai-tool-card">
+      <img src="Lumen5.png" alt="Lumen5" />
+      <h2>Lumen5</h2>
+      <p>Lumen5 is a video creation platform that uses AI to help you turn text into engaging video content.</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>We are passionate about AI and the tools that empower individuals and businesses to reach their potential. Our website showcases the best AI tools designed for creativity, productivity, and innovation. Our mission is to provide access to powerful AI-driven solutions that can transform the way you work, create, and succeed.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>If you have any questions or inquiries, feel free to reach out to us. We'd love to hear from you!</p>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 The Best AI Tools. Built by Rithisha 💙</p>
+  </footer>
+
+  <script>
+    // Optional: Parallax effect for smooth scrolling
+    window.addEventListener('scroll', function() {
+      var scrollPosition = window.scrollY;
+      document.querySelector('.parallax').style.backgroundPositionY = -(scrollPosition * 0.5) + "px";
+    });
+
+    // Optional: Smooth scroll for the page
+    document.querySelector('html').style.scrollBehavior = 'smooth';
+  </script>
+
+</body>
+</html>
